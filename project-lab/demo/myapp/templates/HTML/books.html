@@ -1,0 +1,62 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliotecă Digitală - Comunitatea TW</title>
+    <link rel="stylesheet" href="{% static 'CSS/style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/home_style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/books_style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/cursor.css' %}">
+</head>
+<body class="home-page">
+    <header class="glass-header">
+        <div class="container header-content">
+            <h1>Comunitatea TW 2026</h1>
+            <nav>
+                <a href="{% url 'home' %}">Acasă</a>
+                <a href="{% url 'universities' %}">Facultăți</a>
+                <a href="{% url 'chatbot' %}">ChatBot</a>
+                <a href="{% url 'galerie' %}">Galerie Foto</a>
+                <a href="{% url 'books' %}" class="active">Bibliotecă API</a>
+                <a href="{% url 'login' %}" class="logout-btn">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="glass-books-container">
+            <div class="books-header">
+                <h2>Căutare Resurse & Cărți (Open Library API)</h2>
+                <p>Explorează cărți și documentație tehnică folosind un API public REST.</p>
+            </div>
+
+        
+            <form id="searchForm">
+                <input id="queryInput" type="text" placeholder="Caută o carte sau un subiect (ex: javascript, python, algorithms)..." autocomplete="off">
+                <button id="searchBtn" type="submit" class="modern-btn">Search</button>
+            </form>
+
+        
+            <p id="status" aria-live="polite"></p>
+
+        
+            <div id="results"></div>
+        </div>
+    </main>
+
+    <footer class="glass-footer">
+        <div class="container">
+            <p>&copy; 2026 Comunitatea de Tehnologii Web. Toate drepturile rezervate.</p>
+            <p class="footer-links">
+                <a href="#">Universitatea de Vest din Timișoara</a> • 
+                <a href="#">Facultatea de Matematică și Informatică</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="{% static 'JS/cursor.js' %}"></script>
+    <script src="{% static 'JS/books.js' %}"></script>
+</body>
+</html>

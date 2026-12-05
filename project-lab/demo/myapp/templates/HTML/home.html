@@ -18,6 +18,7 @@
                 <a href="{% url 'universities' %}">Facultăți</a>
                 <a href="{% url 'chatbot' %}">ChatBot</a>
                 <a href="{% url 'galerie' %}">Galerie Foto</a>
+                <a href="{% url 'books' %}">Bibliotecă API</a>
                 <a href="{% url 'login' %}" class="logout-btn">Logout</a>
             </nav>
         </div>
@@ -49,6 +50,13 @@
                 <h3>ChatBot Integrat</h3>
                 <p>Ai o problemă cu codul? Asistentul nostru virtual este gata să te ajute cu debugging.</p>
                 <a href="{% url 'chatbot' %}" class="card-btn">Pornește chat</a>
+            </div>
+
+            <div class="glass-card">
+                <div class="icon">📚</div>
+                <h3>Bibliotecă Digitală</h3>
+                <p>Caută cărți și resurse academice în timp real prin Open Library API.</p>
+                <a href="{% url 'books' %}" class="card-btn">Caută cărți</a>
             </div>
         </section>
     </main>
