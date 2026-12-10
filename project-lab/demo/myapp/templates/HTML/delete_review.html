@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Șterge Review - Comunitatea TW</title>
+    <link rel="stylesheet" href="{% static 'CSS/style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/review_style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/cursor.css' %}">
+</head>
+<body class="center-content">
+    <div class="glass-review-card delete-card">
+        <h1>Delete Review</h1>
+        <p class="confirm-text">Are you sure you want to delete the review by <strong>{{ review.email }}</strong>?</p>
+        <blockquote class="review-preview">"{{ review.comment }}"</blockquote>
+        
+        <form method="post" class="review-form">
+            {% csrf_token %}
+            <button type="submit" class="modern-btn danger-btn">Delete</button>
+        </form>
+        <a href="{% url 'home' %}" class="back-link">Cancel</a>
+    </div>
+
+    <script src="{% static 'JS/cursor.js' %}"></script>
+</body>
+</html>

@@ -59,6 +59,34 @@
                 <a href="{% url 'books' %}" class="card-btn">Caută cărți</a>
             </div>
         </section>
+
+        <section class="reviews-section">
+            <div class="reviews-header">
+                <h2>Reviews & Feedback</h2>
+                <a href="{% url 'submit_review' %}" class="card-btn">+ Lasă un Review</a>
+            </div>
+
+            <ul class="reviews-list">
+                {% for review in reviews %}
+                <li class="glass-review-item">
+                    <div class="review-top">
+                        <strong>{{ review.email }}</strong>
+                        <span class="review-date">{{ review.date|date:"d M Y, H:i" }}</span>
+                    </div>
+                    <p class="review-rating">Rating: {{ review.rating }} / 5 ⭐</p>
+                    <p class="review-comment">{{ review.comment }}</p>
+                    <div class="review-actions">
+                        <a href="{% url 'update_review' review.id %}" class="action-link edit-link">Update</a>
+                        <a href="{% url 'delete_review' review.id %}" class="action-link delete-link">Delete</a>
+                    </div>
+                </li>
+                {% empty %}
+                <li class="glass-review-item empty-msg">
+                    <p>Nu există încă review-uri. Fii primul care lasă o părere!</p>
+                </li>
+                {% endfor %}
+            </ul>
+        </section>
     </main>
 
     <footer class="glass-footer">

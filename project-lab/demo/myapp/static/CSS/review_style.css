@@ -1,0 +1,123 @@
+.center-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.glass-review-card {
+    width: 100%;
+    max-width: 520px;
+    background: rgba(30, 41, 59, 0.65);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.glass-review-card h1 {
+    margin: 0;
+    text-align: center;
+    font-size: 26px;
+    background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.review-form p {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.review-form label {
+    color: #cbd5e1;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(15, 23, 42, 0.7);
+    color: #f8fafc;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.review-form input:focus,
+.review-form select:focus,
+.review-form textarea:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.15);
+}
+
+.modern-btn {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.modern-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(139, 92, 246, 0.35);
+}
+
+.danger-btn {
+    background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%);
+}
+
+.danger-btn:hover {
+    box-shadow: 0 10px 20px rgba(239, 68, 68, 0.35);
+}
+
+.confirm-text {
+    color: #e2e8f0;
+    text-align: center;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.review-preview {
+    margin: 5px 0;
+    padding: 12px 16px;
+    background: rgba(15, 23, 42, 0.5);
+    border-left: 3px solid #ef4444;
+    border-radius: 8px;
+    color: #94a3b8;
+    font-style: italic;
+}
+
+.back-link {
+    text-align: center;
+    color: #a78bfa;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+    color: #c4b5fd;
+}

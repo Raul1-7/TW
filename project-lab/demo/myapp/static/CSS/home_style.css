@@ -2,6 +2,8 @@
 body.home-page {
     height: auto;
     min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
     justify-content: flex-start;
     align-items: stretch;
 }
@@ -240,4 +242,115 @@ main.container {
         width: 100%;
         max-width: 100%;
     }
+}
+
+.reviews-section {
+    margin-top: 50px;
+    margin-bottom: 40px;
+}
+
+.reviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.reviews-header h2 {
+    margin: 0;
+    font-size: 24px;
+    color: #f8fafc;
+}
+
+.reviews-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.glass-review-item {
+    background: rgba(30, 41, 59, 0.55);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 20px 24px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.glass-review-item:hover {
+    border-color: rgba(139, 92, 246, 0.4);
+}
+
+.review-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.review-top strong {
+    color: #e2e8f0;
+    font-size: 16px;
+}
+
+.review-date {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.review-rating {
+    color: #fbbf24;
+    font-weight: 600;
+    font-size: 14px;
+    margin: 4px 0 10px 0;
+}
+
+.review-comment {
+    color: #cbd5e1;
+    line-height: 1.5;
+    margin: 0 0 14px 0;
+}
+
+.review-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.action-link {
+    padding: 6px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+}
+
+.edit-link {
+    background: rgba(59, 130, 246, 0.2);
+    color: #93c5fd;
+    border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.edit-link:hover {
+    background: rgba(59, 130, 246, 0.4);
+    color: #fff;
+}
+
+.delete-link {
+    background: rgba(239, 68, 68, 0.2);
+    color: #fca5a5;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.delete-link:hover {
+    background: rgba(239, 68, 68, 0.4);
+    color: #fff;
 }
